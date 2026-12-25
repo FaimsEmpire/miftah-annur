@@ -38,7 +38,7 @@ label.f{display:block;font-size:13px;font-weight:600;color:var(--m)}label.chk{di
 .more{display:grid;grid-template-columns:1fr 1fr;gap:10px}.more button{flex-direction:column;padding:16px 8px;min-height:84px}
 #modal{position:fixed;inset:0;background:#06211c99;display:none;align-items:flex-end;justify-content:center;z-index:9}
 #modal .box{background:#fff;width:100%;max-width:520px;max-height:90vh;overflow:auto;border-radius:24px 24px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom));animation:sheet .28s ease-out}#modal .box>button{width:100%}
-#toast{position:fixed;bottom:calc(84px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--t);color:#fff;padding:12px 18px;border-radius:14px;display:none;z-index:10;font-size:14px;width:max-content;max-width:90%}
+#toast{position:fixed;top:calc(76px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);background:var(--t);color:#fff;padding:12px 18px;border-radius:14px;display:none;z-index:10;font-size:14px;width:max-content;max-width:90%}
 #load{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--au),#fff,var(--au));background-size:200%;animation:flow 1s linear infinite;display:none;z-index:20}
 .land{display:grid;gap:16px}.hero{background:linear-gradient(150deg,var(--g),var(--g2));color:#fff;border-radius:24px;padding:28px 22px;animation:up .4s both}.hero .bk{animation:bob 3.4s ease-in-out infinite;width:70px;height:70px;margin-bottom:14px}.hero h2{font-size:27px;line-height:1.2;letter-spacing:-.02em;margin-bottom:10px;max-width:15em}.hero p{opacity:.92;max-width:34em;margin-bottom:18px}
 .feat{display:grid;gap:12px}.feat .card{margin:0}.login .acts button{flex:1}
@@ -49,7 +49,7 @@ footer{text-align:center;font-size:12.5px;color:var(--m);padding:10px 16px 26px;
 body.in{padding-left:232px}body.in header{margin-left:-232px;padding-left:24px;height:68px}nav{top:68px;bottom:0;right:auto;width:232px;flex-direction:column;border-top:0;border-right:1px solid var(--l);padding:16px 12px;gap:4px;overflow:auto}
 nav button{flex:none;flex-direction:row;justify-content:flex-start;font-size:15px;gap:12px;padding:11px 14px;min-height:46px}nav .xs{display:inline-flex}nav .lg{display:none}
 main{padding:26px 28px}.ttl{font-size:25px}.grid{grid-template-columns:repeat(4,1fr)}.grid.t3{grid-template-columns:repeat(3,1fr)}.grid>.card:last-child:nth-child(odd){grid-column:auto}.tools button{flex:0 0 auto}
-#modal{align-items:center}#modal .box{border-radius:24px;padding:24px}#toast{bottom:28px}body.in footer{padding-bottom:26px}
+#modal{align-items:center}#modal .box{border-radius:24px;padding:24px}body.in footer{padding-bottom:26px}
 .land{grid-template-columns:1.25fr 1fr;align-items:stretch}.hero{padding:48px 44px}.hero h2{font-size:38px}.land .login{margin:0;display:flex;flex-direction:column;justify-content:center;padding:28px}.feat{grid-column:1/-1;grid-template-columns:repeat(3,1fr)}}
 
 /* tema Islamik */
@@ -105,6 +105,9 @@ nav button:nth-child(5n+1) svg.i{color:#1e7a4c}nav button:nth-child(5n+2) svg.i{
 .hb2{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.hb2 button{flex:1 1 150px;min-height:50px;font-size:15.500px}.wh{background:#fffdf7;color:var(--g)}.wh2{background:#ffffff26;color:#fff;min-height:38px;padding:7px 13px;font-size:13px;margin-top:10px}
 .sec{font-size:20px;margin:26px 2px 12px}.home .feat{display:grid;grid-template-columns:1fr;gap:10px}.fx{display:flex;gap:13px;align-items:center;margin:0}.stp3{display:grid;gap:10px;margin-bottom:12px}.stp3 div{display:flex;gap:13px;align-items:center;background:var(--soft);border-radius:16px;padding:13px 15px}.stp3 .med{margin:0}.stp3 p{font-weight:600}
 @media(min-width:900px){.home .feat,.stp3{grid-template-columns:repeat(3,1fr)}.hb2{justify-content:flex-start}.hb2 button{flex:0 0 auto;min-width:180px}.home .hero{padding:52px}}
+.stp{flex-wrap:nowrap}.stp>span{flex:1}.stp button{flex:none}.btn.full{margin-bottom:8px}.er{background:#fdeceb;color:#8f1f18;border-radius:12px;padding:11px 13px;margin:0 0 12px;font-size:14px;font-weight:600}.hint{background:var(--soft);border-radius:12px;padding:11px 13px;margin:14px 0 10px;font-size:14px}
+.spin{display:inline-block;width:16px;height:16px;border:2.5px solid #ffffff66;border-top-color:#fff;border-radius:50%;margin-right:9px;vertical-align:-3px;animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(1turn)}}button:disabled{opacity:.85}
+.crd{border:1.5px solid var(--au);border-radius:16px;overflow:hidden}.crd div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 15px}.crd div+div{border-top:1px solid #e6dcc3}.crd b{font-size:19px;user-select:all;overflow-wrap:anywhere}.btn.full{display:block;width:100%;text-align:center;background:var(--g);color:#fff}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 @media print{body>*:not(#modal){display:none!important}body{padding:0!important;background:#fff}#modal{position:static!important;background:none!important}#modal button{display:none!important}#modal .box{max-height:none;max-width:none}}
 </style></head><body>
@@ -113,4 +116,4 @@ nav button:nth-child(5n+1) svg.i{color:#1e7a4c}nav button:nth-child(5n+2) svg.i{
 <nav id="nav"></nav><main id="main"></main>
 <footer>Direka &amp; dibangunkan oleh FAIMS EMPIRE<br><a target="_blank" rel="noopener" href="https://wa.me/601113000434?text=Hi%20FAIMS%20EMPIRE%2C%20saya%20berminat%20dengan%20sistem%20anda.">601113000434</a> · <a href="mailto:faimsempire@gmail.com?subject=Pertanyaan%20sistem">faimsempire@gmail.com</a><span class="pol"><a href="polisi-privasi.html">Privasi</a> · <a href="polisi-pemulangan.html">Pemulangan</a> · <a href="polisi-penghantaran.html">Penyampaian</a></span></footer><div id="load"></div>
 <div id="modal"><div class="box" id="box"></div></div><div id="toast"></div>
-<script src="config.js?v=2"></script><script src="app.js?v=14"></script></body></html>
+<script src="config.js?v=2"></script><script src="app.js?v=15"></script></body></html>
