@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Sistem Kelas Mengaji Miftah Annur: pendaftaran, kehadiran, kemajuan bacaan dan yuran online."><meta name="theme-color" content="#0b6b5d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><title>Kelas Mengaji Miftah Annur</title>
+<style>
+:root{--g:#0b6b5d;--g2:#12a08a;--au:#e0a92e;--bg:#f3f8f6;--c:#fff;--t:#10261f;--m:#5d746c;--l:#dceae5;--r:#c0392b}
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{background:var(--bg);color:var(--t);font-size:15px;padding-bottom:90px}
+header{background:linear-gradient(120deg,var(--g),var(--g2),var(--g));background-size:200%;animation:flow 8s ease infinite;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
+@keyframes flow{50%{background-position:100%}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@keyframes bob{50%{transform:translateY(-6px)}}
+header h1{font-size:17px}header small{opacity:.85;display:block}
+header .sp{flex:1}
+.demo{background:#fff3d1;color:#6b4e00;text-align:center;font-size:12.5px;padding:6px 10px}
+main{max-width:900px;margin:auto;padding:12px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;position:sticky;top:0;background:var(--bg);z-index:3}
+button,.btn{border:0;border-radius:12px;padding:10px 14px;font-size:14px;font-weight:600;cursor:pointer;background:var(--g);color:#fff;text-decoration:none;display:inline-block;transition:transform .15s}
+button:active,.btn:active{transform:scale(.95)}
+.alt{background:#e3f1ed;color:var(--g)}.gold{background:var(--au);color:#2b1d00}.red{background:#fbe6e3;color:var(--r)}
+header button{background:#ffffff2b}
+nav button{white-space:nowrap;background:#fff;color:var(--m);border:1px solid var(--l)}
+nav button.on{background:var(--g);color:#fff}
+.card{background:var(--c);border:1px solid var(--l);border-radius:18px;padding:14px;margin-bottom:12px;animation:up .35s both}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-bottom:12px}
+.grid .card{margin:0}.n{font-size:24px;font-weight:800;color:var(--g)}.m{color:var(--m);font-size:13px}
+h2{font-size:16px;margin:4px 0 10px}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--l)}
+.row:first-of-type{border-top:0}
+.acts{display:flex;gap:6px;flex-wrap:wrap}.acts button,.acts a{padding:7px 10px;font-size:13px}
+.tag{font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;background:#e3f1ed;color:var(--g)}
+.tag.no{background:#fbe6e3;color:var(--r)}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--l);border-radius:12px;font-size:16px;margin:4px 0 10px;background:#fff;color:var(--t)}
+label.chk{display:flex;gap:8px;font-size:13px;margin-bottom:10px}label.chk input{width:auto;margin:0}
+.bar{height:9px;background:#e3f1ed;border-radius:9px;overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--g2),var(--au));animation:grow .9s both}
+@keyframes grow{from{width:0}}
+#modal{position:fixed;inset:0;background:#0007;display:none;align-items:flex-end;justify-content:center;z-index:9}
+#modal .box{background:#fff;width:100%;max-width:480px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px;animation:up .3s}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--t);color:#fff;padding:10px 16px;border-radius:20px;display:none;z-index:10;font-size:13.5px;width:max-content;max-width:90%}
+.hero{text-align:center;padding:18px}.hero svg{animation:bob 3s ease-in-out infinite}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.roles button{padding:20px 10px;font-size:15px}
+footer{text-align:center;font-size:12px;color:var(--m);padding:18px 10px}footer a{color:var(--m)}
+.sheet{border:3px double var(--au);border-radius:14px;padding:18px;text-align:center}
+#load{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--au),#fff,var(--au));background-size:200%;animation:flow 1s linear infinite;display:none;z-index:20}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.box .sheet button{display:none}
+footer .pol{display:block;margin-top:6px}label.f{display:block;font-size:13px;color:var(--m)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media print{body>*:not(#modal){display:none!important}#modal{position:static!important;background:none!important}#modal button{display:none!important}#modal .box{max-height:none}}
+</style></head><body>
+<header><svg width="36" height="36" viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M4 12c8-4 14-3 20 2 6-5 12-6 20-2v24c-8-4-14-3-20 2-6-5-12-6-20-2z"/><path d="M24 14v24"/></svg>
+<div><h1>Miftah Annur</h1><small id="sub"></small></div><span class="sp"></span><button id="lang"></button><button id="out"></button></header>
+<nav id="nav"></nav><main id="main"></main>
+<footer>Direka &amp; dibangunkan oleh FAIMS EMPIRE<br><a target="_blank" rel="noopener" href="https://wa.me/601113000434?text=Hi%20FAIMS%20EMPIRE%2C%20saya%20berminat%20dengan%20sistem%20anda.">601113000434</a> · <a href="mailto:faimsempire@gmail.com?subject=Pertanyaan%20sistem">faimsempire@gmail.com</a><span class="pol"><a href="polisi-privasi.html">Privasi</a> · <a href="polisi-pemulangan.html">Pemulangan</a> · <a href="polisi-penghantaran.html">Penyampaian</a></span></footer><div id="load"></div>
+<div id="modal"><div class="box" id="box"></div></div><div id="toast"></div>
+<script src="config.js"></script><script src="app.js"></script></body></html>
